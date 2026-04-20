@@ -54,7 +54,7 @@ A multi-agent research system built with [deepagents](https://github.com/deepage
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/deepagents-research-coordinator.git
+git clone https://github.com/smnomaan/deepagents-research-coordinator.git
 cd deepagents-research-coordinator
 
 # Install dependencies with uv
